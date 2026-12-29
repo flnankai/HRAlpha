@@ -1,0 +1,20 @@
+Package: HRAlpha
+Type: Package
+Title: Robust Random Projection Tests for Alpha in Factor Models
+Version: 1.0.0
+Authors@R: person("Long", "Feng", role = c("aut", "cre"),
+    email = "flnankai@nankai.edu.cn", comment = "Nankai University")
+Description: Test the joint significance of pricing errors in linear factor
+    models using a calibrated average of projected Hettmansperger-Randles
+    statistics. Fit three benchmark tests, compute efficiency ratios,
+    generate elliptical panels and analyse rolling windows. Reconstruct
+    the numerical exhibits of Feng from archived simulations and portfolio
+    test results.
+License: file LICENSE
+Depends: R (>= 4.1.0)
+Imports: grDevices, graphics, stats, utils
+Encoding: UTF-8
+NeedsCompilation: no
+Packaged: 2026-12-29 14:20:35 UTC; agent
+Author: Long Feng [aut, cre] (Nankai University)
+Maintainer: Long Feng <flnankai@nankai.edu.cn>

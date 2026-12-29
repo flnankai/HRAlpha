@@ -1,0 +1,4 @@
+bibentry(bibtype = "Unpublished",
+    title = "A Robust Random Projection Test for Alpha under Strong Dependence and Heavy Tails",
+    author = person("Long","Feng"), year = "2026",
+    note = "Manuscript, School of Statistics and Data Science, Nankai University")
