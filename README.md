@@ -1,6 +1,7 @@
 # HRAlpha 1.0.0
 
 **A Robust Random Projection Test for Alpha under Strong Dependence and Heavy Tails**  
+Ping Zhao, School of Mathematical Sciences, Tiangong University  
 Long Feng, School of Statistics and Data Science, Nankai University
 
 ## Installation and replication
